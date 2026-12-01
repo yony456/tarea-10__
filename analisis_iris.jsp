@@ -31,6 +31,7 @@
                <%
                     }
                %>
+               <td>Clasificar</td>
             </tr>
             <!-- ITERACION DE REGISTRO N IRIS -->
             <%
@@ -43,6 +44,10 @@
                 <td><%=iris.instance(i).value(3) %></td>
                 <!-- NUESTRO TARGET -->
                 <td><%=iris.instance(i).stringValue(4) %></td>
+                <!-- reelenamos la columna adisional -->
+                <td>
+                   <a href="clasificar_iris.jsp?sl=<%=iris.instance(i).value(0) %>&sw=<%=iris.instance(i).value(1) %>&pl=<%=iris.instance(i).value(2) %>&pw=<%=iris.instance(i).value(3) %>">Clasifivcar</a>
+                </td>
             </tr>
             <%
                }
